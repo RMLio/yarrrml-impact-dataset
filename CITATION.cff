@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "YARRRML impact dataset"
+abstract: >-
+  Evidence of the scientific and practical uptake of YARRRML: works citing
+  the initial YARRRML demo paper, works mentioning YARRRML without citing it,
+  and public web sources showing its use, each classified by how it engages
+  with YARRRML. Collected up to 28 November 2026.
+authors:
+  - family-names: "De Vleeschauwer"
+    given-names: "Els"
+    affiliation: "IDLab, Ghent University – imec"
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/RMLio/yarrrml-impact-dataset"
+url: "https://github.com/RMLio/yarrrml-impact-dataset"
+keywords:
+  - YARRRML
+  - RML
+  - knowledge graph construction
+  - citation analysis
+  - research impact
+references:
+  - type: conference-paper
+    title: "Declarative Rules for Linked Data Generation at your Fingertips!"
+    authors:
+      - family-names: "Heyvaert"
+        given-names: "Pieter"
+      - family-names: "De Meester"
+        given-names: "Ben"
+      - family-names: "Dimou"
+        given-names: "Anastasia"
+      - family-names: "Verborgh"
+        given-names: "Ruben"
+    collection-title: "The Semantic Web: ESWC 2018 Satellite Events"
+    year: 2018
+    doi: "10.1007/978-3-319-98192-5_40"
