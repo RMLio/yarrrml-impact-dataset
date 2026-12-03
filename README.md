@@ -2,7 +2,7 @@
 
 Evidence of the scientific and practical uptake of [YARRRML](https://rml.io/yarrrml/), a human-friendly YAML-based syntax for declarative knowledge graph construction rules (RML).
 The dataset lists the publications that cite or mention YARRRML and the public web sources that show its use, and classifies how each one engages with YARRRML.
-It supports the impact section of the YARRRML resource paper and was collected up to **28 November 2026**.
+It supports the impact section of the YARRRML resource paper and was collected up to **3 December 2026**.
 
 - **Data:** [yarrrml_impact_overview.csv](yarrrml_impact_overview.csv) (456 rows, UTF-8, comma-separated, one header row)
 - **Licence:** [CC BY 4.0](LICENSE)
@@ -16,7 +16,7 @@ Each row is one item. The column `evidence` splits the rows into three groups:
 | `evidence` | Rows | Clean rows¹ | What |
 |---|---|---|---|
 | `citation` | 197 | 163 | Works that cite the initial YARRRML demo paper² |
-| `uncited-mention` | 101 | 82 | Works that mention YARRRML in their full text without citing it |
+| `uncited-mention` | 101 | 81 | Works that mention YARRRML in their full text without citing it |
 | `web` | 158 | 158 | Public web sources showing use: product documentation, repositories with YARRRML mappings, project deliverables, tutorials, package registries |
 
 ¹ `in_clean_count = yes`: duplicates and non-papers removed (see [Filtering](#filtering)).
@@ -120,16 +120,16 @@ Web sources (`web`):
 | … after filtering | and `in_clean_count = yes` | 163 |
 | … not self-citations | and `is_self_citation != yes` | 139 |
 | … of which theses | and `entry_or_org_type = thesis` | 23 |
-| Uncited mentions | `evidence = uncited-mention` and `in_clean_count = yes` | 82 |
+| Uncited mentions | `evidence = uncited-mention` and `in_clean_count = yes` | 81 |
 | Web sources | `evidence = web` | 158 |
 | … without the YARRRML authors | and `involves_yarrrml_authors = no` | 130 |
 
-Roles of the 139 independent citing works and of the 82 clean uncited mentions:
+Roles of the 139 independent citing works and of the 81 clean uncited mentions:
 
 | | USES | TOOLING | EVALUATES | BACKGROUND | CITED-ONLY | NOT-CHECKED |
 |---|---|---|---|---|---|---|
 | Citing (n=139) | 49 | 21 | 8 | 50 | 10 | 1 |
-| Uncited (n=82) | 37 | 6 | 1 | 34 | – | 4 |
+| Uncited (n=81) | 37 | 6 | 1 | 34 | – | 3 |
 
 To reproduce them, for example with pandas:
 
@@ -143,7 +143,7 @@ independent = citing[citing.is_self_citation != "yes"]
 uncited = clean[clean.evidence == "uncited-mention"]
 web = df[df.evidence == "web"]
 
-print(len(citing), len(independent), len(uncited), len(web))  # 163 139 82 158
+print(len(citing), len(independent), len(uncited), len(web))  # 163 139 81 158
 print(independent.role.value_counts())
 print(uncited.role.value_counts())
 print((web.involves_yarrrml_authors == "no").sum())            # 130
@@ -161,7 +161,7 @@ print((web.involves_yarrrml_authors == "no").sum())            # 130
 
 ## Use of AI
 
-The data was collected and processed with **Claude Opus 5.5** (Anthropic, model ID `claude-opus-5-5`), used as a coding agent through Claude Code, from 19 to 28 November 2026, under the direction of a human researcher.
+The data was collected and processed with **Claude Opus 5.5** (Anthropic, model ID `claude-opus-5-5`), used as a coding agent through Claude Code, from 19 November to 3 December 2026, under the direction of a human researcher.
 
 - **Human:** chose the goal and the seed paper, exported the Google Scholar results, obtained papers that block scripts or need library access, chose the proceedings to scan, and decided which seed papers to keep.
 - **LLM:** wrote and ran the collection, download, extraction and merge scripts; searched for free copies of papers; assigned the roles, descriptions, entry types and duplicate flags; searched and classified the web evidence; and drafted this README.
