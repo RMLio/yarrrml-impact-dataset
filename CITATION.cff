@@ -3,12 +3,12 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "YARRRML impact dataset"
 abstract: >-
-  Evidence of the scientific and practical uptake of YARRRML: works citing
-  the initial YARRRML demo paper, works mentioning YARRRML without citing it,
+  Evidence of the scientific and practical uptake of YARRRML: papers citing
+  the initial YARRRML demo paper, papers mentioning YARRRML without citing it,
   and public web sources showing its use, each classified by how it engages
-  with YARRRML. Collected up to 28 November 2026.
+  with YARRRML. Collected up to 3 December 2026.
 authors:
-  - family-names: "De Vleeschauwer"
+  - family-names: "de Vleeschauwer"
     given-names: "Els"
     affiliation: "IDLab, Ghent University – imec"
 version: "1.0.0"
