@@ -6,7 +6,7 @@ It supports the impact section of the YARRRML resource paper and was collected u
 
 - **Data:** [yarrrml_impact_overview.csv](yarrrml_impact_overview.csv) (456 rows, UTF-8, comma-separated, one header row)
 - **Reproducibility:** raw data and scripts in [reproducibility/](reproducibility/README.md); `./reproducibility/reproduce.sh` rebuilds the table and the counts in the paper
-- **Licence:** [CC BY 4.0](LICENSE)
+- **Licence:** data [CC BY 4.0](LICENSE), code in `reproducibility/` (`reproduce.sh`, `table_counts.py`, `scripts/`) [MIT](LICENSE-CODE)
 - **Cite as:** see [CITATION.cff](CITATION.cff) (DOI: *added on the first Zenodo release*)
 - **Maintained by:** the [KNoWS team](https://knows.idlab.ugent.be), IDLab, Ghent University – imec
 
@@ -196,6 +196,7 @@ The data was collected and processed with **Claude Opus 5.5** (Anthropic, model 
 ## Licence
 
 The dataset is published under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+The code in `reproducibility/` (`reproduce.sh`, `table_counts.py` and `scripts/`) is published under the [MIT licence](LICENSE-CODE).
 Titles, author names and other bibliographic metadata are facts taken from the cited papers and the open indexes; the papers themselves remain under their own licences.
 
 ## Contact
