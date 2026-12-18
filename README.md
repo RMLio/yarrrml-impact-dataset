@@ -5,6 +5,7 @@ The dataset lists the publications that cite or mention YARRRML and the public w
 It supports the impact section of the YARRRML resource paper and was collected up to **3 December 2026**.
 
 - **Data:** [yarrrml_impact_overview.csv](yarrrml_impact_overview.csv) (456 rows, UTF-8, comma-separated, one header row)
+- **Reproducibility:** raw data and scripts in [reproducibility/](reproducibility/README.md); `./reproducibility/reproduce.sh` rebuilds the table and the counts in the paper
 - **Licence:** [CC BY 4.0](LICENSE)
 - **Cite as:** see [CITATION.cff](CITATION.cff) (DOI: *added on the first Zenodo release*)
 - **Maintained by:** the [KNoWS team](https://knows.idlab.ugent.be), IDLab, Ghent University – imec

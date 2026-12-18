@@ -1,0 +1,421 @@
+{
+ "queried": "2026-11-27",
+ "bulk_title_abstract": {
+  "total": 11,
+  "token": null,
+  "data": [
+   {
+    "paperId": "05b6ea65df95fe905d58dd0f5b644ef704f58a18",
+    "externalIds": {
+     "DBLP": "conf/esws/ToledoICG24",
+     "DOI": "10.1007/978-3-031-78952-6_51",
+     "CorpusId": 269756333
+    },
+    "title": "RMLdoc: Documenting Mapping Rules for Knowledge Graph Construction",
+    "venue": "ESWC Satellite Events",
+    "year": 2024,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "2056266963",
+      "name": "Jhon Toledo"
+     },
+     {
+      "authorId": "2268766312",
+      "name": "Ana Iglesias-Molina"
+     },
+     {
+      "authorId": "1404333852",
+      "name": "David Chaves-Fraga"
+     },
+     {
+      "authorId": "1398926410",
+      "name": "D. Garijo"
+     }
+    ]
+   },
+   {
+    "paperId": "2c0c3d2c7a12a34bc5147393a0b013213eb4d1cd",
+    "externalIds": {
+     "DBLP": "conf/icwe/Iglesias-Molina23",
+     "DOI": "10.1007/978-3-031-34444-2_19",
+     "CorpusId": 259213627
+    },
+    "title": "Human-Friendly RDF Graph Construction: Which One Do You Chose?",
+    "venue": "International Conference on Web Engineering",
+    "year": 2023,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "1485497099",
+      "name": "Ana Iglesias-Molina"
+     },
+     {
+      "authorId": "1404333852",
+      "name": "David Chaves-Fraga"
+     },
+     {
+      "authorId": "2220348484",
+      "name": "Ioannis Dasoulas"
+     },
+     {
+      "authorId": "1722023",
+      "name": "Anastasia Dimou"
+     }
+    ]
+   },
+   {
+    "paperId": "39fc40fdbed76f5eb15dfba288259d232263f4aa",
+    "externalIds": {
+     "MAG": "3109539875",
+     "PubMedCentral": "7924692",
+     "DBLP": "journals/peerj-cs/Garcia-Gonzalez20",
+     "DOI": "10.7717/peerj-cs.318",
+     "CorpusId": 229481327,
+     "PubMed": "33816968"
+    },
+    "title": "ShExML: improving the usability of heterogeneous data mapping languages for first-time users",
+    "venue": "PeerJ Computer Science",
+    "year": 2020,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.7717/peerj-cs.318",
+     "status": "GOLD",
+     "license": "CCBY"
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "1409722166",
+      "name": "Herminio García-González"
+     },
+     {
+      "authorId": "2634072",
+      "name": "Iovka Boneva"
+     },
+     {
+      "authorId": "2573120",
+      "name": "S. Staworko"
+     },
+     {
+      "authorId": "1729679",
+      "name": "Jose Emilio Labra Gayo"
+     },
+     {
+      "authorId": "2493048481",
+      "name": "J. M. Cueva Lovelle"
+     }
+    ]
+   },
+   {
+    "paperId": "4a10083401a8744578e83e4a80670ed0d740d94b",
+    "externalIds": {
+     "DOI": "10.20868/upm.thesis.83239",
+     "CorpusId": 273823362
+    },
+    "title": "Applying deep semantics to the representation of clinical data to improve machine usability",
+    "venue": "",
+    "year": null,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.20868/upm.thesis.83239",
+     "status": "GOLD",
+     "license": "CCBYNCND"
+    },
+    "publicationTypes": null,
+    "authors": [
+     {
+      "authorId": "2175085561",
+      "name": "Pablo Alarcón Moreno"
+     }
+    ]
+   },
+   {
+    "paperId": "666d1ec2de822ac62a0b92372782be3e72e130e9",
+    "externalIds": {
+     "MAG": "2886942038",
+     "DBLP": "conf/esws/HeyvaertMDV18",
+     "DOI": "10.1007/978-3-319-98192-5_40",
+     "CorpusId": 51909398
+    },
+    "title": "Declarative Rules for Linked Data Generation at Your Fingertips!",
+    "venue": "Extended Semantic Web Conference",
+    "year": 2018,
+    "openAccessPdf": {
+     "url": "https://biblio.ugent.be/publication/8566988/file/8566992.pdf",
+     "status": "GREEN",
+     "license": "other-oa"
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "1896690",
+      "name": "Pieter Heyvaert"
+     },
+     {
+      "authorId": "2959801",
+      "name": "B. De Meester"
+     },
+     {
+      "authorId": "1722023",
+      "name": "Anastasia Dimou"
+     },
+     {
+      "authorId": "1723397",
+      "name": "R. Verborgh"
+     }
+    ]
+   },
+   {
+    "paperId": "7672c9fe1937db39d7470961e3fe55a153127f12",
+    "externalIds": {
+     "DBLP": "conf/swat4ls/CremersBWZNR25",
+     "CorpusId": 287770735
+    },
+    "title": "Lowering Barriers to FAIR Data: A User-Friendly Tool for Semantic Data Transformation",
+    "venue": "SWAT4HCLS",
+    "year": 2025,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "2418065775",
+      "name": "K. Cremers"
+     },
+     {
+      "authorId": "83208499",
+      "name": "C. Bernabé"
+     },
+     {
+      "authorId": "2221065576",
+      "name": "D. Wijnbergen"
+     },
+     {
+      "authorId": "2071885927",
+      "name": "R. Zwart"
+     },
+     {
+      "authorId": "1821914",
+      "name": "A. Niehues"
+     },
+     {
+      "authorId": "144140870",
+      "name": "M. Roos"
+     }
+    ]
+   },
+   {
+    "paperId": "ab15e2c5e74da0bdaa672fe5b19b529bb974ab3e",
+    "externalIds": {
+     "DBLP": "journals/semweb/WarrenMDA24",
+     "DOI": "10.3233/sw-243585",
+     "CorpusId": 260068821
+    },
+    "title": "Path-based and triplification approaches to mapping data into RDF: User behaviours and recommendations",
+    "venue": "Semantic Web",
+    "year": 2024,
+    "openAccessPdf": {
+     "url": "https://content.iospress.com:443/download/semantic-web/sw243585?id=semantic-web%2Fsw243585",
+     "status": "HYBRID",
+     "license": "CCBY"
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "143879978",
+      "name": "P. Warren"
+     },
+     {
+      "authorId": "145160582",
+      "name": "P. Mulholland"
+     },
+     {
+      "authorId": "3256660",
+      "name": "E. Daga"
+     },
+     {
+      "authorId": "3470632",
+      "name": "Luigi Asprino"
+     }
+    ]
+   },
+   {
+    "paperId": "b3d0cd381986ea72ee77f56d278d55dfba37c6a3",
+    "externalIds": {
+     "DBLP": "conf/ircdl/BarzaghiMHP26",
+     "CorpusId": 291259991
+    },
+    "title": "CHAD ASK: Experimenting with a semi-automatic approach based on online surveys to formalise unstructured knowledge in Linked Data",
+    "venue": "Italian Research Conference on Digital Library Management Systems",
+    "year": 2026,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "publicationTypes": [
+     "JournalArticle",
+     "Review"
+    ],
+    "authors": [
+     {
+      "authorId": "2091809997",
+      "name": "Sebastian Barzaghi"
+     },
+     {
+      "authorId": "2057531278",
+      "name": "Arianna Moretti"
+     },
+     {
+      "authorId": "51898010",
+      "name": "Ivan Heibi"
+     },
+     {
+      "authorId": "2382525",
+      "name": "S. Peroni"
+     }
+    ]
+   },
+   {
+    "paperId": "d007a352bda90bffe14f2d2be05abf57bc652f0c",
+    "externalIds": {
+     "DBLP": "conf/kgcw/VleeschauwerHMC25",
+     "CorpusId": 279392554
+    },
+    "title": "Extending RML to Support Permissioned Data Sharing with Multiple Views",
+    "venue": "KGCW@ESWC",
+    "year": 2025,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "2220675949",
+      "name": "Els de Vleeschauwer"
+     },
+     {
+      "authorId": "2926696",
+      "name": "Gerald Haesendonck"
+     },
+     {
+      "authorId": "2959801",
+      "name": "B. De Meester"
+     },
+     {
+      "authorId": "2370758",
+      "name": "P. Colpaert"
+     }
+    ]
+   },
+   {
+    "paperId": "e3fde16acc1a471025a4be6daba105535d493282",
+    "externalIds": {
+     "DBLP": "journals/tgdk/SchmidtGPK25",
+     "DOI": "10.4230/TGDK.3.3.5",
+     "CorpusId": 283739450
+    },
+    "title": "LLM-Supported Manufacturing Mapping Generation",
+    "venue": "TGDK",
+    "year": 2025,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "2324843233",
+      "name": "W. J. Schmidt"
+     },
+     {
+      "authorId": "1403922102",
+      "name": "Irlán Grangel-González"
+     },
+     {
+      "authorId": "1709709",
+      "name": "A. Paschke"
+     },
+     {
+      "authorId": "1697928",
+      "name": "E. Kharlamov"
+     }
+    ]
+   },
+   {
+    "paperId": "edd2a87831be4d5ea8c53489989e5faf9f5e21c7",
+    "externalIds": {
+     "DBLP": "conf/semweb/HaesendonckMMAC23",
+     "CorpusId": 267501949
+    },
+    "title": "YARRRML + LDES: Simultaneously Lowering Complexity from Knowledge Graph Generation and Publication",
+    "venue": "International Workshop on the Semantic Web",
+    "year": 2023,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "publicationTypes": [
+     "JournalArticle"
+    ],
+    "authors": [
+     {
+      "authorId": "2926696",
+      "name": "Gerald Haesendonck"
+     },
+     {
+      "authorId": "2959801",
+      "name": "B. De Meester"
+     },
+     {
+      "authorId": "40973821",
+      "name": "Julián Andrés Rojas Meléndez"
+     },
+     {
+      "authorId": "1742222115",
+      "name": "Dylan Van Assche"
+     },
+     {
+      "authorId": "2370758",
+      "name": "P. Colpaert"
+     }
+    ]
+   }
+  ]
+ },
+ "snippet_fulltext": {
+  "_error": 429
+ }
+}
